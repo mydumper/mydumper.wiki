@@ -22,5 +22,5 @@ This needs to be completed and should be a guide when new features are added
 ## myloader
 * imports table structures
 * reads the directory and enqueue the data files
-** imports data files
+* imports data files
 
