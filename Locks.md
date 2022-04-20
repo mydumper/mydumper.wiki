@@ -7,16 +7,16 @@ To get a consistent backup, mydumper needs to send `FLUSH TABLE WITH READ LOCK` 
 
 # Options that affects locking mechanism 
 
-* -k, --no-locks
+* -k, --no-locks<br>
 This instruction will avoid to execute the temporary shared read lock causing inconsistent backups.
 
-* --no-backup-locks
+* --no-backup-locks<br>
 Percona implemented in 5.6.16-64.0 and discarded in 8.0 a mechanism to `block updates to non-transactional tables and DDL statements for all tables`. This options force to avoid the usage of this lock. 
 
-* --lock-all-tables
+* --lock-all-tables<br>
 Instead of using FTWRL, mydumper is going to use LOCK TABLE for the tables that needs to be dump.
 
-* --less-locking
+* --less-locking<br>
 If you have InnoDB and non-InnoDB tables, then the UNLOCK TABLES that releases the FTWRL will stay up to the last non-InnoDB table is dump. With this option, the non-InnoDB tables are locked individually releasing the FTWRL earlier.
  
 
