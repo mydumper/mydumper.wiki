@@ -7,6 +7,6 @@ You can get one doing this:
 1. Run ulimit -c unlimited before starting my program
 2. Run sudo sysctl -w kernel.core_pattern=/tmp/core-%e.%p.%h.%t
 
-Then, create a ticket with the core dump to review where and why it failed.
+Then, create a ticket with the core dump located in /tmp/core-%e.%p.%h.%t to review where and why it failed.
 
 Reference: https://jvns.ca/blog/2018/04/28/debugging-a-segfault-on-linux/
