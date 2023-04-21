@@ -1,3 +1,4 @@
+WARNING: This page is outdated
 # mydumper
 
 ![](https://raw.githubusercontent.com/mydumper/mydumper/doc-images/docs/images/mydumper.png)
