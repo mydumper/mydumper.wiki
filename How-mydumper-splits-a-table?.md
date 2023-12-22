@@ -17,7 +17,7 @@ The accepted values for the parameter are:
 * 2 values like value1:value2 which means that value1 is going to be used for min_rows and starting_point and value2 for max_rows.
 * The 3 values like min_rows:starting_point:max_rows
 
-If you want to split by Primary Key you must consider that min_rows must be grater than the value reported on the column Rows in `SHOW TABLE STATUS`, otherwise a full table scan will be performed.
+If you want to split by Primary Key you must consider that min_rows must be greater than the value reported on the column Rows in `SHOW TABLE STATUS`, otherwise a full table scan will be performed.
 
 ### No split
 If the table is not partitioned or it doesn't have a primary key that we can use, mydumper will perform a full table scan.
