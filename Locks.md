@@ -1,6 +1,6 @@
 This document explains how mydumper gets a consistent backup, what options do we have that alter the behavior and use cases.
 
-# Consistent backup (obsolete)
+# Consistent backup
 To get a consistent backup, mydumper needs to send `FLUSH TABLE WITH READ LOCK` in the main connection, so threads can connect to the database at the same point in time. Once all the threads execute `START TRANSACTION WITH CONSISTENT SNAPSHOT`, we are going to send a DDL level lock if it is available as it depends on the version of the database and finally release the `FLUSH TABLE WITH READ LOCK` with an `UNLOCK TABLES`.
 ![](https://raw.githubusercontent.com/mydumper/mydumper/doc-images/docs/images/locks.png)
 
