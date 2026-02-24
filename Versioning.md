@@ -15,3 +15,16 @@ As soon as we release a major or minor version, users start to detect bugs. Most
 ## When are we going to release a v1 / Production Ready?
 We have been working to understand all the use cases that we have. However, there are new use cases all the time and it has been challenging to change mydumper and myloader to work as one single tool. What I can say right now, if we don't change or find something that we need to change in the main engine of mydumper and myloader for at least 6 months, then we are going to be able to release a v1. Honestly, I hope to start 2024 with a stable production ready version, as last changes that we did on mydumper and myloader opened the engines and reduced the memory usage which was a huge issue before.
 
+# Release of Version 1.0
+
+Since the release of version 1.0, MyDumper will be start using vA.B.C nomenclature. We want to keep a Long Term Support release cycle. 
+
+## When we change A (Major)?
+If I found a backward compatibility at file level, then we are going to increase A. This means that file manipulation will not the same on different major versions. It doesn't means that it will never work, there might be scenarios where it could work, and we are going to document them as you could modify the backup to allow you to import with newer versions.
+
+## When we change B (Minor)?
+We try to fill a release as much as possible with new features and bug fixes, and after a couple of months or when we found bugs that can't be patch to current version, we release a new version. 
+
+## When we change C (Patch)?
+This number will identify if this is a production ready version (odd numbers) or if it is a testing release (even numbers)
+
